@@ -32,12 +32,15 @@ title: "People"
 
 </div>
 
+
 <div class="person-affiliation">
 
 Hakubi Center for Advanced Research  
 Graduate School of Agriculture (concurrent)  
 **Kyoto University**
 
+S-545, Faculty of Agriculture Building  
+Yoshida North Campus  
 Kitashirakawa Oiwake-cho, Sakyo-ku, Kyoto, 606-8502 Japan
 
 <div class="person-affiliation-jp">
@@ -87,6 +90,64 @@ I’m interested in the abiotic and biotic drivers of ecological stability. Spec
 
 </div>
 
+
+<div class="person-entry">
+
+<img
+  class="person-photo"
+  src="assets/images/people/mayu-suzuki.jpg"
+  alt="Mayu Suzuki"
+>
+
+<div class="person-details">
+
+<div class="person-name-row">
+  <h2 class="person-name">Mayu Suzuki</h2>
+  <span class="pronouns">She/Her</span>
+</div>
+
+<div class="jp-person-name">鈴木 麻友</div>
+
+<p class="person-position"><strong>Administrative Assistant</strong> | 事務補佐員</p>
+
+<div class="person-qualifications">
+
+**BAgr** (Obihiro University of Agriculture and Veterinary Medicine, Japan)
+
+</div>
+
+<div class="person-affiliation">
+
+Graduate School of Agriculture  
+**Kyoto University**
+
+S-385, Faculty of Agriculture Building  
+Yoshida North Campus  
+Kitashirakawa Oiwake-cho, Sakyo-ku, Kyoto, 606-8502 Japan
+
+<div class="person-affiliation-jp">
+
+農学研究科  
+**京都大学**
+
+〒606-8502 京都市左京区北白川追分町  
+農学部総合館 S-385号室（吉田キャンパス北部構内）
+
+</div>
+
+</div>
+
+<p class="person-bio">
+I provide administrative support for the group's research activities and serve as Secretary to the Leadership Team of the Response Diversity Network. I've been practising yoga and meditation for many years (though my 瞑想 is 迷走). I love being in nature and listening to music. I live with a mysterious fairy in the form of a black cat, and an angel in the form of a dog who is passionate about taking his human for walks.
+</p>
+
+<p class="person-keywords-jp">
+自然・音楽・リラックス
+</p>
+
+</div>
+
+</div>
 
 <div class="person-entry">
 
