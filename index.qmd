@@ -8,7 +8,7 @@ description: "Samuel R.P-J. Ross — ecologist studying ecological stability, re
 
 <div class="eyebrow">ECOLOGICAL STABILITY · RESPONSE DIVERSITY · ECOACOUSTICS</div>
 
-# The balance of nature
+# What explains real-world ecosystem stability?
 
 <p class="hero-name">Samuel R.P-J. Ross</p>
 
