@@ -1038,6 +1038,26 @@ footer {
   line-height: 1;
 }
 
+/* People — funding acknowledgements */
+
+.person-funding {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid $line;
+  font-size: .82rem;
+  line-height: 1.65;
+  color: $muted;
+}
+
+.person-funding .vacancy-jst-logo {
+  margin: .8rem 0 0;
+}
+
+.person-funding .vacancy-jst-logo img {
+  max-width: 200px;
+  max-height: 100px;
+}
+
 /* =========================================================
    Open positions
    ========================================================= */

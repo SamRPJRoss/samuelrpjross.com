@@ -145,6 +145,22 @@ I provide administrative support for the group's research activities and serve a
 自然・音楽・リラックス
 </p>
 
+<div class="person-funding">
+
+This position is supported by the [JST 創発 (FOREST) programme](https://www.jst.go.jp/souhatsu/research/panel_oki.html): 音響解析による生態系レジリエンス解明 | *Elucidating the drivers of ecosystem resilience through acoustic analysis*.
+
+<a class="vacancy-jst-logo"
+   href="https://www.jst.go.jp/souhatsu/research/panel_oki.html"
+   target="_blank"
+   rel="noopener noreferrer">
+  <img
+    src="assets/images/research/sohatsu-logo.png"
+    alt="JST FOREST (創発的研究支援事業)"
+  >
+</a>
+
+</div>
+
 </div>
 
 </div>
